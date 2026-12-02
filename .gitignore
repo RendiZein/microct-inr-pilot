@@ -1,0 +1,9 @@
+# Downloaded external dataset (fetched on demand via scripts/download_cwi_data.py)
+data/
+
+# Python & test caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+Thumbs.db

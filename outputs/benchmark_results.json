@@ -1,0 +1,267 @@
+{
+  "hardware": {
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce GTX 1650",
+    "torch_version": "2.14.1+cu126",
+    "total_benchmark_runtime_s": 883.96
+  },
+  "experiment_1_cwi_sim2real": {
+    "img_size": 128,
+    "n_ray_samples": 160,
+    "diagnostics": {
+      "dataset_dir": "Experimental 2D fan-beam X-ray CT dataset of a laser-cut Shepp\u00e2\u20ac\u201cLogan-like phantom",
+      "num_views": 901,
+      "num_detectors": 478,
+      "flat_pre_mean": 36512.98,
+      "flat_post_mean": 37044.51,
+      "tube_flux_drift_pct": 1.456,
+      "air_ray_mean": -0.01212,
+      "air_ray_std": 0.00371,
+      "sino_min": -0.02865,
+      "sino_max": 1.04509,
+      "negative_fraction": 0.6313
+    },
+    "geometry_mm": {
+      "sod_mm": 234.92,
+      "sdd_mm": 400.001,
+      "odd_mm": 165.081,
+      "det_cols": 478,
+      "det_pixel_mm": 0.2992,
+      "vol_width_mm": 36.901,
+      "tra_det_mm": -0.0731,
+      "tra_obj_mm": 0.0395
+    },
+    "full_view_reference": {
+      "n_views": 901,
+      "rel_sinogram_residual": 0.03335,
+      "runtime_s": 30.41
+    },
+    "benchmarks": {
+      "12_views": {
+        "y_sim": {
+          "CGLS": {
+            "psnr_db": 17.17,
+            "ssim": 0.4022,
+            "nrmse": 0.2506,
+            "runtime_s": 0.44
+          },
+          "FISTA-TV": {
+            "psnr_db": 23.35,
+            "ssim": 0.8402,
+            "nrmse": 0.1231,
+            "runtime_s": 5.96
+          },
+          "Fourier-INR": {
+            "psnr_db": 21.93,
+            "ssim": 0.7259,
+            "nrmse": 0.1449,
+            "runtime_s": 42.91
+          },
+          "SIREN-INR": {
+            "psnr_db": 18.56,
+            "ssim": 0.6946,
+            "nrmse": 0.2138,
+            "runtime_s": 28.91
+          },
+          "SelfCalib-INR": {
+            "psnr_db": 21.89,
+            "ssim": 0.7233,
+            "nrmse": 0.1457,
+            "runtime_s": 47.26,
+            "learned_delta_u_mm": -0.005,
+            "learned_air_offset_b": -3e-05
+          }
+        },
+        "y_exp": {
+          "CGLS": {
+            "psnr_db": 16.53,
+            "ssim": 0.3885,
+            "nrmse": 0.2699,
+            "runtime_s": 0.43
+          },
+          "FISTA-TV": {
+            "psnr_db": 23.37,
+            "ssim": 0.8721,
+            "nrmse": 0.1228,
+            "runtime_s": 5.98
+          },
+          "Fourier-INR": {
+            "psnr_db": 22.89,
+            "ssim": 0.7634,
+            "nrmse": 0.1298,
+            "runtime_s": 36.55
+          },
+          "SIREN-INR": {
+            "psnr_db": 18.5,
+            "ssim": 0.7134,
+            "nrmse": 0.2152,
+            "runtime_s": 28.86
+          },
+          "SelfCalib-INR": {
+            "psnr_db": 22.12,
+            "ssim": 0.7308,
+            "nrmse": 0.1418,
+            "runtime_s": 46.68,
+            "learned_delta_u_mm": -0.07,
+            "learned_air_offset_b": -0.01344
+          }
+        }
+      },
+      "24_views": {
+        "y_sim": {
+          "CGLS": {
+            "psnr_db": 20.75,
+            "ssim": 0.4591,
+            "nrmse": 0.166,
+            "runtime_s": 0.67
+          },
+          "FISTA-TV": {
+            "psnr_db": 23.24,
+            "ssim": 0.8587,
+            "nrmse": 0.1246,
+            "runtime_s": 6.94
+          },
+          "Fourier-INR": {
+            "psnr_db": 24.22,
+            "ssim": 0.7747,
+            "nrmse": 0.1114,
+            "runtime_s": 36.84
+          },
+          "SIREN-INR": {
+            "psnr_db": 20.14,
+            "ssim": 0.7096,
+            "nrmse": 0.1781,
+            "runtime_s": 33.75
+          },
+          "SelfCalib-INR": {
+            "psnr_db": 24.19,
+            "ssim": 0.7733,
+            "nrmse": 0.1118,
+            "runtime_s": 46.72,
+            "learned_delta_u_mm": 0.0004,
+            "learned_air_offset_b": -0.0001
+          }
+        },
+        "y_exp": {
+          "CGLS": {
+            "psnr_db": 20.18,
+            "ssim": 0.4565,
+            "nrmse": 0.1773,
+            "runtime_s": 0.66
+          },
+          "FISTA-TV": {
+            "psnr_db": 23.29,
+            "ssim": 0.8867,
+            "nrmse": 0.124,
+            "runtime_s": 6.8
+          },
+          "Fourier-INR": {
+            "psnr_db": 24.79,
+            "ssim": 0.8054,
+            "nrmse": 0.1043,
+            "runtime_s": 36.66
+          },
+          "SIREN-INR": {
+            "psnr_db": 20.23,
+            "ssim": 0.7321,
+            "nrmse": 0.1764,
+            "runtime_s": 28.85
+          },
+          "SelfCalib-INR": {
+            "psnr_db": 24.15,
+            "ssim": 0.7792,
+            "nrmse": 0.1122,
+            "runtime_s": 46.68,
+            "learned_delta_u_mm": -0.0597,
+            "learned_air_offset_b": -0.01252
+          }
+        }
+      }
+    },
+    "cor_misalignment_ablation": {
+      "injected_detector_error_mm": 0.6,
+      "fixed_geometry_inr": {
+        "psnr_db": 21.82,
+        "ssim": 0.7335,
+        "nrmse": 0.1468
+      },
+      "self_calibrated_inr": {
+        "psnr_db": 23.97,
+        "ssim": 0.7767,
+        "nrmse": 0.1146,
+        "learned_delta_u_mm": -0.6581,
+        "expected_delta_u_mm": -0.6,
+        "learned_air_offset_b": -0.01254
+      }
+    }
+  },
+  "experiment_2_dynamic_flow_inr": {
+    "setup": {
+      "grid_size": 96,
+      "n_rotations": 3,
+      "views_per_rotation": 60,
+      "total_projections": 180,
+      "n_detectors": 128,
+      "anti_inverse_crime_ray_steps": 256,
+      "poisson_photon_count_i0": 25000
+    },
+    "methods": {
+      "Windowed-FBP": {
+        "psnr_db": 17.96,
+        "ssim": 0.6347,
+        "transition_time": {
+          "mae_norm": 0.114,
+          "mae_rotations": 0.3419,
+          "valid_coverage": 0.9961
+        },
+        "runtime_s": 0.42
+      },
+      "Frame-SIRT-TV": {
+        "psnr_db": 19.15,
+        "ssim": 0.7775,
+        "transition_time": {
+          "mae_norm": 0.1166,
+          "mae_rotations": 0.3498,
+          "valid_coverage": 1.0
+        },
+        "runtime_s": 17.37
+      },
+      "Plain-SpaceTime-INR": {
+        "psnr_db": 18.95,
+        "ssim": 0.8088,
+        "transition_time": {
+          "mae_norm": 0.0361,
+          "mae_rotations": 0.1084,
+          "valid_coverage": 1.0
+        },
+        "runtime_s": 106.7
+      },
+      "Physics-Flow-INR": {
+        "psnr_db": 19.06,
+        "ssim": 0.8084,
+        "transition_time": {
+          "mae_norm": 0.035,
+          "mae_rotations": 0.1049,
+          "valid_coverage": 1.0
+        },
+        "flow_field": {
+          "epe": 0.3464,
+          "rel_mag_err_pct": 34.28,
+          "angular_err_deg": 14.9
+        },
+        "mu_net_params": 29506,
+        "total_params": 34404,
+        "runtime_s": 142.21
+      }
+    },
+    "memory_compression": {
+      "inr_2dt_params": 34404,
+      "inr_2dt_kb": 134.39,
+      "discrete_2dt_kb": 6480.0,
+      "compression_ratio_2dt": 48.2,
+      "inr_4d_mb_est": 1.91,
+      "discrete_4d_gb_1024cube_x100": 400.0,
+      "compression_ratio_4d_est": 214748.0
+    }
+  }
+}
